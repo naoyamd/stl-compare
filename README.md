@@ -43,6 +43,10 @@ STL解析は最大4本のBlob Web Workerで行い、解析済み頂点バッフ�
 - `stl_viewer.html` — UIとスタイル
 - `app.js` — STL解析、WebGL2描画、同期操作
 
+## Contributing
+
+変更を提案する場合は、[CONTRIBUTING.md](CONTRIBUTING.md) の確認手順を参照してください。
+
 ## License
 
 [MIT](LICENSE)
